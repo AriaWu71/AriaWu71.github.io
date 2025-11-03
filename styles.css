@@ -417,8 +417,8 @@ section {
 
 /* Career Timeline Overview */
 .career-timeline-overview {
-    margin: 2rem 0;
-    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    padding: 0.75rem 1rem;
     background: linear-gradient(135deg, #c2185b 0%, #d81b60 100%);
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(194, 24, 91, 0.2);
@@ -426,10 +426,10 @@ section {
 }
 
 .career-timeline-overview h3 {
-    font-size: 1rem;
+    font-size: 0.875rem;
     font-weight: 600;
     color: white;
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
     text-align: center;
 }
 
@@ -438,7 +438,7 @@ section {
     align-items: flex-start;
     justify-content: space-between;
     position: relative;
-    padding: 0.5rem 0;
+    padding: 0.25rem 0;
 }
 
 .timeline-step {
@@ -451,20 +451,20 @@ section {
 }
 
 .timeline-dot {
-    width: 16px;
-    height: 16px;
+    width: 12px;
+    height: 12px;
     border-radius: 50%;
     background: white;
-    border: 3px solid #fce4ec;
-    margin-bottom: 0.75rem;
+    border: 2px solid #fce4ec;
+    margin-bottom: 0.5rem;
     transition: var(--transition);
 }
 
 .timeline-step.active .timeline-dot {
-    width: 20px;
-    height: 20px;
+    width: 14px;
+    height: 14px;
     background: #fce4ec;
-    box-shadow: 0 0 0 4px rgba(252, 228, 236, 0.3);
+    box-shadow: 0 0 0 3px rgba(252, 228, 236, 0.3);
 }
 
 .timeline-step:hover .timeline-dot {
@@ -477,7 +477,7 @@ section {
     height: 2px;
     background: rgba(255, 255, 255, 0.3);
     align-self: flex-start;
-    margin-top: 7px;
+    margin-top: 5px;
     position: relative;
 }
 
@@ -501,25 +501,25 @@ section {
 
 .timeline-label {
     text-align: center;
-    font-size: 0.75rem;
+    font-size: 0.625rem;
 }
 
 .timeline-year {
     font-weight: 600;
     color: #fce4ec;
-    margin-bottom: 0.15rem;
+    margin-bottom: 0.1rem;
 }
 
 .timeline-company {
     font-weight: 600;
     color: white;
-    margin-bottom: 0.15rem;
-    line-height: 1.2;
+    margin-bottom: 0.1rem;
+    line-height: 1.1;
 }
 
 .timeline-role {
     color: rgba(255, 255, 255, 0.85);
-    font-size: 0.7rem;
+    font-size: 0.5625rem;
 }
 
 .timeline-step.active .timeline-company {
